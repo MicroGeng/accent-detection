@@ -9,6 +9,9 @@ const passageBank = [
   "Our neighbor grows tomatoes on her balcony. Every evening she waters the plants and counts how many have turned red.",
   "We reached the beach while the sand was still cool. My brother collected shells and I watched a fishing boat return to shore.",
   "At the library, a girl asked for a book about stars. The librarian showed her how to find the brightest one in the winter sky.",
+  "My cat knocked a glass off the table and stared at me. I told him to apologize. He pushed the empty plate off next, so I think he appealed the decision.",
+  "I bought a smart fridge to help me eat better. Last night it reminded me that I had opened the door six times. I told it to mind its own vegetables.",
+  "A duck followed me into the bakery and stood in line like everyone else. When the cashier asked what he wanted, he stared at the bread. Honestly, so did I.",
 ]
 
 function drawPassages(exclude = []) {
@@ -453,7 +456,7 @@ export default function App() {
       </header>
       <main className="wrap">
         <h1>English accent detector<span aria-hidden="true">.</span></h1>
-        <p className="intro">Read aloud or upload a recording to see which of 13 accent labels the model predicts.</p>
+        <p className="intro">Read the passage aloud or upload a recording of yourself speaking English. The model will predict one of 13 accent labels.</p>
         <div className="layout">
           <section className="reader" aria-labelledby="passage-title">
             <div className="reader-head">
