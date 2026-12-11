@@ -8,7 +8,7 @@ import numpy as np
 import torch
 from transformers import AutoFeatureExtractor, AutoModel
 
-MODEL_PATH = Path(__file__).with_name("accent_classifier_bundle.joblib")
+MODEL_PATH = Path(__file__).with_name("v2_final_accent_classifier_bundle.joblib")
 SAMPLE_RATE = 16_000
 
 if not MODEL_PATH.is_file():
