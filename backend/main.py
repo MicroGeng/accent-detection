@@ -12,10 +12,14 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:5173",
         "http://127.0.0.1:5173",
+        "https://accent-detection.vercel.app",
     ],
     allow_methods=["POST"],
     allow_headers=["*"],
 )
+@app.get("/health")
+def health():
+    return {"status": "ok"}
 
 @app.post("/predict")
 def predict(file: UploadFile):

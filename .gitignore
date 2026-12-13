@@ -19,3 +19,5 @@ venv/
 archive/
 cache_wav2vec/
 .ipynb_checkpoints/
+
+backend/docker-compose.yml

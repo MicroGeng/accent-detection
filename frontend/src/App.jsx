@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from "react"
+const API_URL = (import.meta.env.VITE_API_URL || "http://127.0.0.1:8000")
+  .replace(/\/+$/, "")
 
-const endpoint = "http://127.0.0.1:8000/predict"
+const endpoint = `${API_URL}/predict`
 const passageBank = [
   "Please call Stella. Ask her to bring these things with her from the store: Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob. We also need a small plastic snake and a big toy frog for the kids. She can scoop these things into three red bags, and we will go meet her Wednesday at the train station.",
   "The last train left the station just before sunset. Through the window, we could see little houses and sheep in the fields.",
