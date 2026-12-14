@@ -207,33 +207,30 @@ const studioStyles = `
   body { display: block; }
   body > #root { box-sizing: border-box; display: block; width: 100%; max-width: none; min-height: 100vh; margin: 0; padding: 0; border: 0; text-align: left; }
   .studio, .studio * { box-sizing: border-box; }
-  .studio { min-height: 100vh; background: #f6f5ef; color: #192522; font-family: "DM Sans", system-ui, sans-serif; font-weight: 400; line-height: 1.5; }
-  .studio .wrap { width: 100%; max-width: none; margin: 0; padding-inline: clamp(18px, 3.5vw, 64px); }
+  .studio { min-height: 100vh; background: #f6f5ef; color: #192522; font-family: "DM Sans Variable", system-ui, sans-serif; font-size: 16px; font-weight: 400; letter-spacing: normal; line-height: 1.5; }
+  .studio .wrap { width: 100%; max-width: none; margin: 0; padding-inline: clamp(20px, 3.5vw, 64px); }
   .studio .mast { border-bottom: 1px solid #d9dcd3; }
-  .studio .brand { min-height: 69px; display: flex; align-items: center; gap: 12px; font-size: 20px; font-weight: 730; letter-spacing: -.06em; }
-  .studio .soundmark { display: inline-flex; align-items: center; justify-content: center; gap: 2px; width: 34px; height: 34px; background: #233b36; color: #dcf582; border-radius: 10px; }
-  .studio .soundmark i { display: block; width: 3px; height: 8px; background: currentColor; border-radius: 4px; }
-  .studio .soundmark i:nth-child(2) { height: 16px; } .studio .soundmark i:nth-child(3) { height: 23px; } .studio .soundmark i:nth-child(4) { height: 12px; }
+  .studio .brand { min-height: 68px; display: flex; align-items: center; gap: 12px; font-size: 18px; font-weight: 600; }
   .studio main { padding-block: clamp(28px, 5vw, 64px) 52px; }
-  .studio h1 { color: #192522; font-family: "DM Serif Text", Georgia, serif; font-weight: 500; font-size: clamp(38px, 5.6vw, 79px); letter-spacing: -.058em; line-height: 1.05; margin: 0; }
-  .studio h1 span { color: #668133; }
-  .studio .intro { margin: 14px 0 29px; max-width: 66ch; color: #4e5d55; }
+  .studio h1 { color: #192522; font-family: Spectral, Georgia, serif; font-weight: 500; font-size: clamp(36px, 5.6vw, 76px); letter-spacing: -.025em; line-height: 1.08; margin: 0; }
+  .studio .intro { margin: 16px 0 28px; max-width: 66ch; color: #4e5d55; font-size: 18px; }
   .studio .layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(265px, .43fr); gap: 20px; align-items: start; }
-  .studio h2 { color: inherit; margin: 0; font-size: 19px; font-weight: 690; letter-spacing: -.035em; line-height: 1.3; }
-  .studio .reader { background: #1b302c; color: #f1f4e7; border-radius: 20px; padding: clamp(22px, 3.4vw, 45px); }
+  .studio h2 { color: inherit; margin: 0; font-family: inherit; font-size: 18px; font-weight: 600; letter-spacing: normal; line-height: 1.35; }
+  .studio .reader { background: #1b302c; color: #f1f4e7; border-radius: 20px; padding: clamp(24px, 3.4vw, 44px); }
   .studio .reader-head, .studio .reader-foot, .studio .control-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-  .studio .reader-head { padding-bottom: 19px; border-bottom: 1px solid #455952; }
-  .studio button, .studio .filepicker { font: inherit; font-size: 14px; font-weight: 650; cursor: pointer; transition: background .15s ease; }
+  .studio .reader-head { padding-bottom: 20px; border-bottom: 1px solid #455952; }
+  .studio button, .studio .filepicker { font: inherit; font-size: 14px; font-weight: 500; cursor: pointer; transition: background-color 150ms ease-out; }
+  .studio .control-icon { flex: none; width: 16px; height: 16px; }
   .studio button:focus-visible, .studio .filepicker:focus-within, .studio .switch:has(input:focus-visible) { outline: 3px solid #5c95df; outline-offset: 4px; }
   .studio button:disabled, .studio .filepicker:has(input:disabled) { opacity: .56; cursor: default; }
-  .studio .shuffle { border: 1px solid #64766d; background: transparent; color: #f1f4e7; border-radius: 24px; padding: 6px 12px; display: inline-flex; gap: 6px; align-items: center; }
-  .studio .shuffle span { font-size: 19px; line-height: 1; } .studio .shuffle:hover:enabled { background: #344b43; }
-  .studio .reading-text { font: clamp(19px, 1.78vw, 25px)/1.53 "Spectral", Georgia, serif; color: #b6c5ba; letter-spacing: -.014em; }
-  .studio .reading-text p { margin: 22px 0; }
-  .studio .reading-text span { transition: color .13s ease, background-color .13s ease; }
+  .studio .shuffle { border: 1px solid #64766d; background: transparent; color: #f1f4e7; border-radius: 8px; min-height: 36px; padding: 4px 12px; display: inline-flex; gap: 8px; align-items: center; }
+  .studio .shuffle:hover:enabled { background: #344b43; }
+  .studio .reading-text { font: clamp(19px, 1.78vw, 25px)/1.53 Spectral, Georgia, serif; color: #b6c5ba; }
+  .studio .reading-text p { margin: 24px 0; }
+  .studio .reading-text span { transition: color 150ms ease-out, background-color 150ms ease-out; }
   .studio .reading-text .spoken { color: #fff; background-color: #38625a; }
-  .studio .reader-foot { flex-wrap: wrap; border-top: 1px solid #455952; padding-top: 17px; }
-  .studio .switch { display: inline-flex; position: relative; align-items: center; gap: 9px; cursor: pointer; font-size: 14px; }
+  .studio .reader-foot { flex-wrap: wrap; border-top: 1px solid #455952; padding-top: 16px; }
+  .studio .switch { display: inline-flex; position: relative; align-items: center; gap: 8px; cursor: pointer; font-size: 14px; }
   .studio .switch input, .studio .filepicker input { position: absolute; width: 1px; height: 1px; opacity: 0; }
   .studio .toggle { background: #65716b; width: 32px; height: 19px; border-radius: 20px; padding: 3px; }
   .studio .toggle::after { content: ''; display: block; width: 13px; height: 13px; background: white; border-radius: 50%; }
@@ -241,27 +238,25 @@ const studioStyles = `
   .studio .switch input:checked + .toggle::after { transform: translateX(13px); background: #20362d; }
   .studio .counter, .studio .status { font-size: 12px; font-variant-numeric: tabular-nums; }
   .studio .counter { color: #c5d3c8; }
-  .studio .transcript, .studio .tracker-note { color: #dce6da; font-size: 14px; margin: 15px 0 0; }
-  .studio .transcript b { color: #d7ed86; margin-right: 6px; }
+  .studio .transcript, .studio .tracker-note { color: #dce6da; font-size: 14px; margin: 16px 0 0; }
+  .studio .transcript b { color: #d7ed86; font-weight: 600; margin-right: 8px; }
   .studio .controls { display: grid; gap: 12px; }
-  .studio .card { min-width: 0; background: #fffef9; border: 1px solid #d8dcd2; border-radius: 16px; padding: 21px; }
-  .studio .card p { margin: 9px 0 15px; color: #536057; font-size: 14px; }
+  .studio .card { min-width: 0; background: #fffef9; border: 1px solid #d8dcd2; border-radius: 16px; padding: 20px; }
+  .studio .card p { margin: 8px 0 16px; color: #4e5d55; font-size: 14px; }
   .studio .indicator { height: 8px; width: 8px; border-radius: 50%; background: #a6b2a3; }
-  .studio .indicator.live { background: #d14a3e; box-shadow: 0 0 0 5px #fae5df; }
-  .studio .primary, .studio .secondary, .studio .filepicker { min-height: 43px; width: 100%; border-radius: 8px; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 9px 15px; }
+  .studio .indicator.live { background: #d14a3e; }
+  .studio .primary, .studio .secondary, .studio .filepicker { min-height: 44px; width: 100%; border-radius: 8px; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 8px 16px; }
   .studio .primary { color: #203324; background: #d8ee88; border: 1px solid #c2db74; }
   .studio .primary:hover:enabled { background: #cce676; } .studio .primary.stop { background: #fce7de; color: #7c2b20; border-color: #eed1c7; }
-  .studio .record-dot { width: 10px; height: 10px; border-radius: 50%; background: currentColor; }
   .studio .secondary, .studio .filepicker { position: relative; color: #2f4439; border: 1px solid #b9c5b7; background: #f7f8f1; }
   .studio .filepicker { justify-content: space-between; } .studio .filepicker:hover { background: #f0f3e9; }
-  .studio .filepicker span:last-child { font-size: 18px; }
   .studio .status { display: block; color: #57655b; margin-top: 8px; }
   .studio .filename { overflow-wrap: anywhere; }
   .studio .prediction { background: #eaf0e1; border-color: #d3ddc7; }
   .studio .prediction p { margin-bottom: 0; } .studio .prediction .error { color: #893a29; }
-  .studio .prediction .label-result { font: 500 34px/1.15 "DM Serif Text", Georgia, serif; color: #203d2e; text-transform: capitalize; }
+  .studio .prediction .label-result { font: 500 32px/1.15 Spectral, Georgia, serif; color: #203d2e; text-transform: capitalize; }
   .studio .prediction .secondary { margin-top: 12px; }
-  @media (max-width: 760px) { .studio .layout { grid-template-columns: 1fr; } .studio .reader { padding: 22px; } .studio .brand { min-height: 55px; } }
+  @media (max-width: 760px) { .studio .layout { grid-template-columns: 1fr; } .studio .brand { min-height: 56px; } .studio .intro { font-size: 16px; } }
   @media (prefers-reduced-motion: reduce) { .studio * { transition: none !important; } }
 `
 
@@ -282,7 +277,6 @@ export default function App() {
   const busy = phase !== "idle"
 
   useEffect(() => {
-    document.title = "Accent Jaya Studio"
     active.current = true
     return () => {
       active.current = false
@@ -336,7 +330,7 @@ export default function App() {
       if (highlight) {
         setPhase("loadingReader")
         try { readingModel = await loadReader() }
-        catch { if (active.current) setNotice("Word tracking is unavailable. Check reading-en.tar.gz in frontend/public. You can still record.") }
+        catch { if (active.current) setNotice("Word highlighting is unavailable. You can still record.") }
         if (!active.current) { close(); return }
         setPhase("permission")
       }
@@ -452,18 +446,23 @@ export default function App() {
       <style>{studioStyles}</style>
       <header className="mast">
         <div className="wrap brand">
-          <span className="soundmark" aria-hidden="true"><i /><i /><i /><i /><i /></span>
+          <img src={`${import.meta.env.BASE_URL}studio-mark.svg`} width="36" height="36" alt="" />
           Accent Jaya Studio
         </div>
       </header>
       <main className="wrap">
-        <h1>English accent detector<span aria-hidden="true">.</span></h1>
-        <p className="intro">Read the passage aloud or upload a recording of yourself speaking English. The model will predict one of 13 accent labels.</p>
+        <h1>English accent detector</h1>
+        <p className="intro">Read the passages aloud or upload a recording of yourself speaking English. The model picks one of 13 accent labels.</p>
         <div className="layout">
           <section className="reader" aria-labelledby="passage-title">
             <div className="reader-head">
               <h2 id="passage-title">Reading passages</h2>
-              <button className="shuffle" onClick={shuffle} disabled={busy}><span aria-hidden="true">⟳</span> Shuffle</button>
+              <button className="shuffle" onClick={shuffle} disabled={busy}>
+                <svg className="control-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M3 7h3c5 0 7 10 12 10h3m-3-3 3 3-3 3M3 17h3c1.5 0 2.7-.9 3.8-2.2M14 9.2C15.1 7.9 16.3 7 18 7h3m-3-3 3 3-3 3" />
+                </svg>
+                Shuffle
+              </button>
             </div>
             <div className="reading-text">{reading}</div>
             <div className="reader-foot">
@@ -481,22 +480,30 @@ export default function App() {
           <aside className="controls" aria-label="Audio input and prediction">
             <section className="card">
               <div className="control-head"><h2>Microphone</h2><span className={'indicator ' + (phase === 'recording' ? 'live' : '')} aria-hidden="true" /></div>
-              <p>Start recording, then read the passages aloud from the first word.</p>
+              <p>Read the passages aloud from the beginning.</p>
               {phase === "recording"
-                ? <button className="primary stop" onClick={stopRecording}><span aria-hidden="true">■</span> Finish &amp; analyze</button>
-                : <button className="primary" disabled={busy} onClick={startRecording}><span className="record-dot" aria-hidden="true" /> Start recording</button>}
+                ? <button className="primary stop" onClick={stopRecording}>
+                  <svg className="control-icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="6" width="12" height="12" rx="1.5" /></svg>
+                  Finish &amp; analyze
+                </button>
+                : <button className="primary" disabled={busy} onClick={startRecording}>
+                  <svg className="control-icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="6" /></svg>
+                  Start recording
+                </button>}
               <small role="status" className="status">{status}</small>
             </section>
             <section className="card">
               <h2>Upload audio</h2>
-              <p>Use an existing MP3 or WAV recording.</p>
+              <p>Choose an MP3 or WAV recording.</p>
               <label className="filepicker">
                 <input ref={picker} type="file" accept=".mp3,.wav" disabled={busy}
                   aria-label="Choose an MP3 or WAV file" onChange={event => {
                     setRecorded(null); setFile(event.target.files[0] || null); setResult(""); setError("")
                   }} />
                 <span>{file ? "Change file" : "Choose file"}</span>
-                <span aria-hidden="true">↑</span>
+                <svg className="control-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M12 16V4m-5 5 5-5 5 5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3" />
+                </svg>
               </label>
               {file && <><p className="filename">{file.name}</p><button className="primary" disabled={busy} onClick={() => predict(file)}>Analyze file</button></>}
             </section>
@@ -504,7 +511,7 @@ export default function App() {
               <h2>Prediction</h2>
               {error ? <p role="alert" className="error">{error}</p> : result
                 ? <p className="label-result">{result}</p>
-                : <p>{phase === "predicting" ? "Listening to your sample…" : "Your predicted accent will appear here."}</p>}
+                : <p>{phase === "predicting" ? "Analyzing audio…" : "Record or upload audio for a prediction."}</p>}
               {recorded && error && <button className="secondary" disabled={busy} onClick={() => predict(recorded)}>Retry prediction</button>}
             </section>
           </aside>
